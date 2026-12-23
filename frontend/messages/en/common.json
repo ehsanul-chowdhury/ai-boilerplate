@@ -1,0 +1,41 @@
+{
+  "loading": "Loading...",
+  "error": "An error occurred",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "confirm": "Confirm",
+  "selectOrganization": "Please select an organization",
+  "actions": {
+    "viewAll": "View all",
+    "create": "Create",
+    "edit": "Edit",
+    "remove": "Remove"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "minLength": "Must be at least {min} characters"
+  },
+  "roles": {
+    "owner": "Owner",
+    "admin": "Admin",
+    "member": "Member"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "team": "Team",
+    "billing": "Billing",
+    "staffPanel": "Staff Panel",
+    "settings": "Settings"
+  },
+  "userMenu": {
+    "myAccount": "My Account",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "logOut": "Log out"
+  }
+}

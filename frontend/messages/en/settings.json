@@ -1,0 +1,47 @@
+{
+  "title": "Settings",
+  "description": "Manage your account settings and preferences",
+  "profile": {
+    "title": "Profile Information",
+    "description": "Update your personal information",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Your full name",
+    "email": "Email",
+    "emailCannotChange": "Email cannot be changed",
+    "bio": "Bio",
+    "bioPlaceholder": "A brief description about yourself...",
+    "bioCount": "{count}/280 characters",
+    "website": "Website",
+    "websitePlaceholder": "https://yoursite.com"
+  },
+  "avatar": {
+    "change": "Change photo",
+    "add": "Add photo",
+    "uploading": "Uploading... {progress}%",
+    "formats": "JPG, PNG, GIF or WebP. Max 5MB.",
+    "updated": "Photo updated successfully!",
+    "removed": "Photo removed successfully!",
+    "confirmRemove": "Are you sure you want to remove your photo?"
+  },
+  "save": {
+    "button": "Save changes",
+    "saving": "Saving...",
+    "success": "Profile updated successfully!",
+    "error": "Error updating profile"
+  },
+  "account": {
+    "title": "Account",
+    "description": "Your account information",
+    "createdAt": "Account created on:"
+  },
+  "errors": {
+    "loadingProfile": "Error loading profile"
+  },
+  "language": {
+    "title": "Language",
+    "description": "Choose your preferred language",
+    "current": "Current language",
+    "en": "English",
+    "pt-BR": "Portuguese (Brazil)"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Team",
+  "description": "Manage your team members and their permissions",
+  "inviteMember": "Invite Member",
+  "members": {
+    "title": "Team Members",
+    "count": "Team Members ({count})",
+    "activeMembers": "Active members of {orgName}",
+    "empty": "No members yet",
+    "emailNotAvailable": "Email not available",
+    "assignedRoles": "Assigned roles",
+    "noSpecificRoles": "No specific roles (using default permissions)",
+    "permissions": "Permissions:",
+    "inSubject": "on {subject}",
+    "inFields": "(fields: {fields})"
+  },
+  "invitations": {
+    "title": "Pending Invitations",
+    "count": "Pending Invitations ({count})",
+    "description": "Invitations awaiting acceptance",
+    "invitedOn": "Invited on {date}",
+    "pending": "Pending"
+  },
+  "actions": {
+    "confirmRemove": "Are you sure you want to remove this member?",
+    "confirmRevoke": "Are you sure you want to revoke this invitation?",
+    "memberRemoved": "Member removed",
+    "invitationRevoked": "Invitation revoked",
+    "invitationSent": "Invitation sent successfully"
+  },
+  "errors": {
+    "loadingError": "Error loading team data",
+    "removeError": "Error removing member",
+    "revokeError": "Error revoking invitation"
+  },
+  "memberDetail": {
+    "email": "Email",
+    "memberSince": "Member since",
+    "bio": "Bio",
+    "removeFromTeam": "Remove from team"
+  },
+  "invite": {
+    "title": "Invite Team Member",
+    "description": "Send an invitation to join your organization. They'll receive an email with a link to accept the invitation.",
+    "email": "Email",
+    "emailPlaceholder": "colleague@example.com",
+    "role": "Role",
+    "roleDescriptions": {
+      "member": "Can view and collaborate",
+      "admin": "Can manage members and settings",
+      "owner": "Full access and control"
+    },
+    "send": "Send Invitation",
+    "cancel": "Cancel",
+    "enterEmail": "Please enter an email address",
+    "sendError": "Failed to send invitation"
+  }
+}

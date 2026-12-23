@@ -1,0 +1,37 @@
+{
+  "title": "Dashboard",
+  "description": "Overview of your projects and tasks in {orgName}",
+  "newProject": "New Project",
+  "stats": {
+    "totalProjects": "Total Projects",
+    "active": "{count} active",
+    "toDo": "To Do",
+    "tasksPending": "tasks pending",
+    "inProgress": "In Progress",
+    "tasksOngoing": "tasks ongoing",
+    "completed": "Completed",
+    "completionRate": "{rate}% completion rate"
+  },
+  "progress": {
+    "title": "Overall Progress",
+    "toDo": "To Do: {count}",
+    "inProgress": "In Progress: {count}",
+    "done": "Done: {count}"
+  },
+  "recentProjects": {
+    "title": "Recent Projects",
+    "description": "Your latest projects",
+    "empty": "No projects yet",
+    "createFirst": "Create your first project"
+  },
+  "pendingTasks": {
+    "title": "Pending Tasks",
+    "description": "Tasks that need attention",
+    "allCaughtUp": "All caught up! No pending tasks."
+  },
+  "priority": {
+    "low": "low",
+    "medium": "medium",
+    "high": "high"
+  }
+}
